@@ -1,0 +1,49 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  background-color: azure;
+  border: groove; 
+  border-color: #4682B4;
+  border-left: 6px groove #001f3f;
+  border-right: 6px groove #001f3f;
+  border-width: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #333
+}
+
+.task-container {
+  border: double;
+  border-width: 15px;
+  border-color: #9c6a28;
+  max-width: 600px;
+  margin :2rem auto;
+  padding:1.5rem;
+  background-color: #D2B48C;
+  text-align: center;
+}
+.task-container ul {
+  text-align: left;
+}
+
+.task-container a:hover {
+  color: #005fa3
+}
+
+.task-detail h2 {
+  color: #333
+}
+
+.task-detail p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #444
+}
+
